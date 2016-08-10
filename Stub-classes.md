@@ -5,6 +5,10 @@ https://gist.github.com/greevex/ced3f88e443b7ce10e0857b8bab6eb9f
 ```php
 <?php
 
+/**
+ * @author greevex
+ * @date   : 8/10/16 7:48 PM
+ */
 class CLD2Detector
 {
 
@@ -13,11 +17,63 @@ class CLD2Detector
     }
 
     /**
+     * Detect text language
+     *
+     * @param string $text
+     *
+     * @return array
+     */
+    public function detect($text)
+    {
+
+    }
+
+    /**
+     * Get state of 'plain text' mode
+     *
+     * @return bool
+     */
+    public function isPlainText()
+    {
+
+    }
+
+    /**
+     * Set state of 'plain text' mode
+     *
+     * @param bool $state
+     */
+    public function setPlainText($state)
+    {
+
+    }
+
+    /**
+     * Get current state of Top level domain hint
+     *
+     * @return string
+     */
+    public function getTldHint()
+    {
+
+    }
+
+    /**
      * Hints about the Top level domain
      *
      * @param string $domain (it: italian, fr: french, de: german etc..)
      */
     public function setTldHint($domain)
+    {
+
+    }
+
+    /**
+     * Get code of language hint
+     *
+     * @return int
+     */
+    public function getLanguageHint()
     {
 
     }
@@ -33,6 +89,16 @@ class CLD2Detector
     }
 
     /**
+     * Get text encoding hint
+     *
+     * @return string
+     */
+    public function getEncodingHint()
+    {
+
+    }
+
+    /**
      * Hints about text encoding
      *
      * @param string $encoding Encoding code (like in class constants)
@@ -41,18 +107,10 @@ class CLD2Detector
     {
 
     }
+}
 
-    /**
-     * Detect text language
-     *
-     * @param string $text
-     *
-     * @return array
-     */
-    public function detect($text)
-    {
-
-    }
+class CLD2Language
+{
 
     /**
      * Get language name by language ID
@@ -89,23 +147,6 @@ class CLD2Detector
     {
 
     }
-
-    /**
-     * Get encoding name by encoding ID
-     *
-     * @param $encoding
-     *
-     * @return string
-     */
-    public static function encodingName($encoding)
-    {
-
-    }
-
-}
-
-class CLD2Language
-{
 
     const ENGLISH                      = 0;  // en
     const DANISH                       = 1;  // da
@@ -726,6 +767,17 @@ class CLD2Language
 
 class CLD2Encoding
 {
+    /**
+     * Get encoding name by encoding ID
+     *
+     * @param $encoding
+     *
+     * @return string
+     */
+    public static function encodingName($encoding)
+    {
+
+    }
 
     const ISO_8859_1           =  0;  //   ASCII
     const ISO_8859_2           =  1;  //   Latin2
